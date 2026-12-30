@@ -31,6 +31,8 @@ mark { padding: 1px 6px; border-radius: 6px; background: var(--agua); color: #00
 .lista li { margin: 0; }
 .lista a { display: flex; align-items: center; justify-content: space-between; min-height: 56px; padding: 12px 18px; border: 1px solid var(--borda); border-radius: 14px; background: var(--superficie); color: var(--texto); font-weight: 600; text-decoration: none; }
 .lista a::after { content: '\203A'; color: var(--agua); font-size: 24px; line-height: 1; }
+.botao { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 14px; background: var(--agua); color: #000; font-weight: 600; text-decoration: none; }
+.botao[hidden] { display: none; }
 .pompom { display: block; width: 200px; height: auto; margin: 40px auto 0; }
 
 footer { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; border-top: 1px solid var(--borda); }

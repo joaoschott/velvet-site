@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfil no Velvet</title>
+<meta name="description" content="Veja o pódio e as resenhas desta pessoa no Velvet.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="../img/icone.png">
+<link rel="apple-touch-icon" href="../img/icone.png">
+<link rel="stylesheet" href="../velvet.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="../">Velvet</a>
+  <h1 id="quem">Um perfil no Velvet</h1>
+  <p class="data">Pódio, gêneros preferidos e resenhas</p>
+</header>
+<main>
+<p><a class="botao" id="abrir" hidden>Abrir no Velvet</a></p>
+<p id="ajuda">Este link abre o perfil de uma pessoa dentro do aplicativo Velvet, no celular.</p>
+<p>Ainda não tem o Velvet? <mark>[PREENCHER: links da App Store e do Google Play]</mark></p>
+<img class="pompom" src="../img/pompom.webp" width="450" height="360" alt="Pompom, o mascote vermelho e felpudo do Velvet, com óculos 3D na cabeça">
+</main>
+<footer>
+  <nav aria-label="Páginas do Velvet">
+    <a href="../privacidade.html">Política de Privacidade</a>
+    <a href="../termos.html">Termos de Uso</a>
+    <a href="../excluir-conta.html">Pedir exclusão da conta</a>
+  </nav>
+</footer>
+<script>
+  // Só o formato de um @ do Velvet é aceito; qualquer outra coisa no endereço é ignorada.
+  const u = new URLSearchParams(location.search).get('u') || '';
+  if (/^[a-z0-9._]{3,20}$/.test(u)) {
+    document.getElementById('quem').textContent = '@' + u;
+    document.title = '@' + u + ' no Velvet';
+    const abrir = document.getElementById('abrir');
+    abrir.href = 'velvet://usuario/' + u;
+    abrir.hidden = false;
+    document.getElementById('ajuda').textContent = 'O botão abre o perfil no aplicativo, se ele estiver instalado neste celular.';
+  }
+</script>
+</body>
+</html>
