@@ -23,9 +23,24 @@ ul, ol { margin: 0 0 14px; padding-left: 22px; }
 li { margin-bottom: 8px; }
 a { color: var(--agua); text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--agua); outline-offset: 3px; border-radius: 4px; }
-mark { padding: 1px 6px; border-radius: 6px; background: var(--agua); color: #000; font-weight: 600; }
-.aviso { margin: 8px 0 0; padding: 14px 16px; border: 1px solid var(--borda); border-radius: 14px; background: var(--superficie); }
-.aviso p { margin: 0; }
+h3 { margin: 28px 0 6px; font: 600 18px/1.35 Inter, system-ui, sans-serif; }
+li > ul { margin: 8px 0 0; }
+
+.tabela { margin: 0 0 18px; overflow-x: auto; border: 1px solid var(--borda); border-radius: 14px; background: var(--superficie); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+th, td { padding: 12px 14px; text-align: left; vertical-align: top; }
+th { color: var(--texto); font-weight: 600; }
+td { border-top: 1px solid var(--borda); color: var(--texto2); }
+/* No celular, cada linha vira um cartão, com o nome da coluna em cima de cada parte. */
+@media (max-width: 640px) {
+  .tabela { overflow: visible; border: 0; border-radius: 0; background: none; }
+  table, tbody, tr, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tr { margin-bottom: 10px; padding: 14px 16px; border: 1px solid var(--borda); border-radius: 14px; background: var(--superficie); }
+  td { padding: 0; border: 0; }
+  td + td { margin-top: 10px; }
+  td::before { content: attr(data-titulo); display: block; color: var(--texto); font-size: 13px; font-weight: 600; }
+}
 
 .lista { display: grid; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
 .lista li { margin: 0; }
