@@ -36,7 +36,7 @@
 <li>Não pedimos sua <strong>localização</strong> nem seus <strong>contatos</strong>.</li>
 <li>Se você criar uma conta, o seu <strong>perfil é público</strong> (veja o item 3.3).</li>
 <li>Câmera e galeria só abrem <strong>quando você toca</strong> para usar.</li>
-<li>O chat com o <strong>Pompom</strong> e o reconhecimento de pôster pela câmera usam <strong>inteligência artificial</strong> de outra empresa (a Anthropic, nos Estados Unidos). Antes de enviar algo para ela, o app pede sua permissão.</li>
+<li>O chat com o <strong>Pompom</strong> e o reconhecimento de filmes pela câmera usam <strong>inteligência artificial</strong> de outra empresa (a Anthropic, nos Estados Unidos). Antes de enviar algo para ela, o app pede sua permissão.</li>
 <li>Você pode <strong>apagar seus dados</strong> e, se tiver conta, <strong>excluir a conta</strong> dentro do app, em Configurações.</li>
 </ul>
 
@@ -88,9 +88,9 @@
 <p>Essas informações passam por um servidor nosso (Supabase Edge Functions) e vão para a <strong>Anthropic</strong>, empresa que fornece o modelo de IA <strong>Claude</strong>. O chat tem <strong>limite de uso por dia</strong>.</p>
 <p><strong>Dica importante:</strong> não escreva no chat informações pessoais sensíveis, como endereço, telefone, documentos, senhas, dados de saúde ou de outras pessoas. O Pompom não precisa disso para indicar filmes.</p>
 
-<h3>3.5 Câmera: reconhecer filme pelo pôster</h3>
-<p>Você pode tirar uma foto de um pôster (ou escolher uma da galeria) para o app descobrir qual é o filme. A foto é enviada para a <strong>Anthropic</strong> só para reconhecer o filme. <strong>O Velvet não guarda essa foto</strong> depois do reconhecimento. Guardamos só a contagem de fotos do dia, para o limite diário.</p>
-<p>Evite fotografar pessoas ou documentos: aponte só para o pôster.</p>
+<h3>3.5 Câmera: reconhecer o filme pela foto</h3>
+<p>Você pode fotografar um <strong>pôster</strong>, a <strong>capa</strong> de um filme ou uma <strong>tela</strong> onde ele aparece (TV, computador ou streaming), ou escolher uma foto da galeria, para o app descobrir qual é o filme. A foto é enviada para a <strong>Anthropic</strong> só para reconhecer o filme. <strong>Depois do reconhecimento, o Velvet descarta a foto</strong>: não guardamos nenhuma cópia dela. Na Anthropic, a foto é apagada em até 30 dias e não é usada para treinar os modelos dela (veja os itens 6 e 7). Guardamos só a contagem de fotos do dia, para o limite diário.</p>
+<p>Evite fotografar pessoas ou documentos: aponte só para o pôster, a capa ou a tela com o filme.</p>
 
 <h3>3.6 Tradução de sinopses</h3>
 <p>Algumas sinopses e biografias de artistas são traduzidas por IA (o mesmo provedor, Anthropic). Só esse texto é enviado, <strong>sem nenhum dado seu</strong>.</p>
@@ -117,8 +117,8 @@
 <th scope="col">Para quê</th>
 <th scope="col">Quando</th>
 </tr></thead><tbody>
-<tr><td data-titulo="Permissão">Câmera</td><td data-titulo="Para quê">Fotografar um pôster</td><td data-titulo="Quando">Só quando você toca para usar</td></tr>
-<tr><td data-titulo="Permissão">Fotos/Galeria</td><td data-titulo="Para quê">Escolher foto de perfil ou de pôster</td><td data-titulo="Quando">Só quando você toca para usar</td></tr>
+<tr><td data-titulo="Permissão">Câmera</td><td data-titulo="Para quê">Fotografar um pôster, uma capa ou uma tela, para reconhecer o filme, ou tirar a sua foto de perfil</td><td data-titulo="Quando">Só quando você toca para usar</td></tr>
+<tr><td data-titulo="Permissão">Fotos/Galeria</td><td data-titulo="Para quê">Escolher a foto de perfil ou uma foto para reconhecer o filme</td><td data-titulo="Quando">Só quando você toca para usar</td></tr>
 <tr><td data-titulo="Permissão">Vibração</td><td data-titulo="Para quê">Pequenas respostas ao toque</td><td data-titulo="Quando">Durante o uso</td></tr>
 </tbody></table></div>
 <p><strong>Não usamos:</strong> localização, contatos, microfone, nem identificadores de publicidade.</p>
@@ -138,7 +138,7 @@
 <tr><td data-titulo="Dado">E-mail e código de acesso</td><td data-titulo="Para quê">Criar a conta, fazer login sem senha e recuperar seus dados</td><td data-titulo="Base legal (LGPD)">Execução do serviço (art. 7º, V)</td></tr>
 <tr><td data-titulo="Dado">Sessão anônima técnica</td><td data-titulo="Para quê">Fazer o app funcionar, proteger contra abuso e aplicar os limites diários</td><td data-titulo="Base legal (LGPD)">Legítimo interesse (art. 7º, IX), sempre respeitando seus direitos</td></tr>
 <tr><td data-titulo="Dado">Mensagens do chat + resumo dos seus gostos enviados à IA</td><td data-titulo="Para quê">Gerar as respostas do Pompom</td><td data-titulo="Base legal (LGPD)">Consentimento (art. 7º, I): o app pede sua permissão antes do primeiro uso</td></tr>
-<tr><td data-titulo="Dado">Foto do pôster enviada à IA</td><td data-titulo="Para quê">Reconhecer o filme</td><td data-titulo="Base legal (LGPD)">Consentimento (art. 7º, I): pedido antes do primeiro uso</td></tr>
+<tr><td data-titulo="Dado">Foto do pôster, da capa ou da tela enviada à IA</td><td data-titulo="Para quê">Reconhecer o filme</td><td data-titulo="Base legal (LGPD)">Consentimento (art. 7º, I): pedido antes do primeiro uso</td></tr>
 <tr><td data-titulo="Dado">Nome, @usuário, resenhas e comentários enviados à IA</td><td data-titulo="Para quê">Conferir se são ofensivos antes de aparecerem para os outros</td><td data-titulo="Base legal (LGPD)">Execução do serviço (art. 7º, V) e legítimo interesse em manter o Velvet seguro (art. 7º, IX)</td></tr>
 <tr><td data-titulo="Dado">Bloqueios e denúncias</td><td data-titulo="Para quê">Proteger você e as outras pessoas</td><td data-titulo="Base legal (LGPD)">Legítimo interesse (art. 7º, IX)</td></tr>
 <tr><td data-titulo="Dado">Registros técnicos de acesso (data, hora, IP)</td><td data-titulo="Para quê">Segurança e cumprimento da lei</td><td data-titulo="Base legal (LGPD)">Cumprimento de obrigação legal (art. 7º, II), quando aplicável, e legítimo interesse (art. 7º, IX)</td></tr>
@@ -146,7 +146,7 @@
 <p>O aceite acontece na hora certa, e um não vale pelo outro:</p>
 <ul>
 <li><strong>Ao criar a conta:</strong> mostramos o texto completo desta Política e dois quadradinhos, que só ficam liberados depois de ler até o final e começam desmarcados: “Li e aceito os Termos de Uso e a Política de Privacidade” e “Concordo com o processamento dos meus dados como descrito na Política de Privacidade”. A conta só é criada com os dois marcados.</li>
-<li><strong>Antes da sua primeira mensagem para o Pompom</strong> e <strong>antes da sua primeira foto de pôster:</strong> são dois avisos separados. Ao tocar em “Entendi, continuar”, você aceita os Termos de Uso e esta Política e consente com o uso de inteligência artificial <strong>naquela função</strong>.</li>
+<li><strong>Antes da sua primeira mensagem para o Pompom</strong> e <strong>antes da sua primeira foto para reconhecer um filme:</strong> são dois avisos separados. Ao tocar em “Entendi, continuar”, você aceita os Termos de Uso e esta Política e consente com o uso de inteligência artificial <strong>naquela função</strong>.</li>
 </ul>
 <p>Guardamos cada aceite, com a data e a versão destes textos.</p>
 <p>A conferência automática do nome, do @usuário, das resenhas e dos comentários faz parte de ter conta e de publicar: sem ela, nada aparece para as outras pessoas.</p>
@@ -163,7 +163,7 @@
 </tr></thead><tbody>
 <tr><td data-titulo="Empresa"><strong>Supabase</strong> (Supabase Inc.)</td><td data-titulo="O que recebe">Dados da conta e do app guardados na nuvem; sessão anônima; mensagens e fotos de passagem pelo servidor intermediário</td><td data-titulo="Por quê">Hospedagem, login, criação do código de acesso e servidor do app</td></tr>
 <tr><td data-titulo="Empresa"><strong>Google</strong> (Gmail)</td><td data-titulo="O que recebe">O seu endereço de e-mail e a mensagem com o código de acesso</td><td data-titulo="Por quê">Só para enviar o código até você</td></tr>
-<tr><td data-titulo="Empresa"><strong>Anthropic</strong> (Anthropic PBC, EUA), modelo Claude</td><td data-titulo="O que recebe">Mensagens do chat, o que está na tela, resumo dos seus gostos, foto do pôster, nome e @usuário (ao criar a conta ou mudar um deles), resenhas, comentários e respostas (antes de publicar) e textos de sinopse</td><td data-titulo="Por quê">Gerar respostas do Pompom, reconhecer filmes, conferir se o que vai aparecer para os outros é ofensivo e traduzir sinopses</td></tr>
+<tr><td data-titulo="Empresa"><strong>Anthropic</strong> (Anthropic PBC, EUA), modelo Claude</td><td data-titulo="O que recebe">Mensagens do chat, o que está na tela, resumo dos seus gostos, foto do pôster, da capa ou da tela, nome e @usuário (ao criar a conta ou mudar um deles), resenhas, comentários e respostas (antes de publicar) e textos de sinopse</td><td data-titulo="Por quê">Gerar respostas do Pompom, reconhecer filmes, conferir se o que vai aparecer para os outros é ofensivo e traduzir sinopses</td></tr>
 <tr><td data-titulo="Empresa"><strong>Apple (iTunes)</strong></td><td data-titulo="O que recebe">Pedido técnico para tocar a prévia de áudio</td><td data-titulo="Por quê">Tocar trilhas sonoras</td></tr>
 <tr><td data-titulo="Empresa"><strong>TMDB</strong></td><td data-titulo="O que recebe">Nenhum dado pessoal (no máximo dados técnicos de conexão, ver item 3.8)</td><td data-titulo="Por quê">Informações de filmes e séries</td></tr>
 <tr><td data-titulo="Empresa"><strong>YouTube</strong> (Google)</td><td data-titulo="O que recebe">Dados técnicos de conexão, quando você abre um trailer</td><td data-titulo="Por quê">Exibir trailers</td></tr>
@@ -176,8 +176,8 @@
 <p>Dados anonimizados (que não identificam ninguém) não são considerados dados pessoais pela LGPD (art. 12).</p>
 
 <h2>6. Transferência internacional</h2>
-<p>A Anthropic fica nos <strong>Estados Unidos</strong>. Por isso, as mensagens do chat, o resumo dos seus gostos, as fotos de pôster, o nome, o @usuário, as resenhas e os comentários enviados para conferência e as sinopses são transferidos para fora do Brasil. A Supabase também é uma empresa estrangeira, mesmo que os servidores fiquem no Brasil. O <strong>Google</strong>, que entrega o e-mail com o código, é dos Estados Unidos e pode tratar o seu endereço de e-mail fora do Brasil.</p>
-<p>Fazemos essa transferência seguindo o art. 33 da LGPD e as regras da ANPD sobre transferência internacional, usando os mecanismos que a lei permite. No chat e na foto do pôster, a base é o seu consentimento específico para essa transferência (art. 33, VIII), dado no aviso de cada função, que você pode retirar em Configurações. Na conferência do que vai aparecer para os outros e no envio do código por e-mail, a base é a execução do serviço que você pediu (art. 33, IX). Segundo os termos comerciais da Anthropic, os dados enviados pela API não são usados para treinar os modelos dela e são apagados dos servidores dela em até 30 dias; conteúdo que viole as regras de uso dela pode ser guardado por até 2 anos.</p>
+<p>A Anthropic fica nos <strong>Estados Unidos</strong>. Por isso, as mensagens do chat, o resumo dos seus gostos, as fotos de pôsteres, capas e telas, o nome, o @usuário, as resenhas e os comentários enviados para conferência e as sinopses são transferidos para fora do Brasil. A Supabase também é uma empresa estrangeira, mesmo que os servidores fiquem no Brasil. O <strong>Google</strong>, que entrega o e-mail com o código, é dos Estados Unidos e pode tratar o seu endereço de e-mail fora do Brasil.</p>
+<p>Fazemos essa transferência seguindo o art. 33 da LGPD e as regras da ANPD sobre transferência internacional, usando os mecanismos que a lei permite. No chat e na foto para reconhecer o filme, a base é o seu consentimento específico para essa transferência (art. 33, VIII), dado no aviso de cada função, que você pode retirar em Configurações. Na conferência do que vai aparecer para os outros e no envio do código por e-mail, a base é a execução do serviço que você pediu (art. 33, IX). Segundo os termos comerciais da Anthropic, os dados enviados pela API não são usados para treinar os modelos dela e são apagados dos servidores dela em até 30 dias; conteúdo que viole as regras de uso dela pode ser guardado por até 2 anos.</p>
 
 <h2>7. Por quanto tempo guardamos</h2>
 <div class="tabela" tabindex="0" role="region" aria-label="Tabela"><table>
@@ -192,7 +192,7 @@
 <tr><td data-titulo="Dado">Sessão anônima, com a cópia na nuvem de quem não tem conta</td><td data-titulo="Quanto tempo">Até 90 dias sem abrir o app, ou quando você apagar os dados</td></tr>
 <tr><td data-titulo="Dado">Mensagens do chat no nosso servidor</td><td data-titulo="Quanto tempo">Não guardamos. A exceção é uma resposta do Pompom denunciada, guardada com a pergunta até a revisão</td></tr>
 <tr><td data-titulo="Dado">Contadores de limite diário</td><td data-titulo="Quanto tempo">Enquanto a conta existir</td></tr>
-<tr><td data-titulo="Dado">Foto do pôster</td><td data-titulo="Quanto tempo">Não é guardada pelo Velvet</td></tr>
+<tr><td data-titulo="Dado">Foto do pôster, da capa ou da tela</td><td data-titulo="Quanto tempo">Não é guardada: o Velvet descarta a foto depois do reconhecimento</td></tr>
 <tr><td data-titulo="Dado">Dados enviados à Anthropic</td><td data-titulo="Quanto tempo">Até 30 dias nos servidores da Anthropic (até 2 anos se violar as regras de uso dela)</td></tr>
 <tr><td data-titulo="Dado">Registros de acesso exigidos por lei</td><td data-titulo="Quanto tempo">Registros técnicos pelo tempo necessário à segurança do serviço; 6 meses, quando a lei exigir (Marco Civil da Internet, art. 15)</td></tr>
 </tbody></table></div>
